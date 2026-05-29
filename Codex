@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>titi page |  60:22</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        // Configuration ng kulay
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        dark: '#1D2129',
+                        secondary: '#86909C',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .shadow-custom {
+                box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            }
+            .bg-blur {
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen font-sans">
+
+    <!-- Background Design -->
+    <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+        <div class="absolute -top-20 -right-20 w-80 h-80 bg-primary/10 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-20 -left-20 w-80 h-80 bg-blue-300/20 rounded-full blur-3xl"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container mx-auto px-4 min-h-screen flex flex-col items-center justify-center py-12">
+        
+        <!-- Logo / Header -->
+        <div class="text-center mb-8">
+            <h1 class="text-[clamp(1.8rem,4vw,2.8rem)] font-bold text-dark mb-2">CORN HUB</h1>
+            <p class="text-secondary text-sm">Isaiah 60:22 - "HI POGI"</p>
+        </div>
+
+        <!-- Login Card -->
+        <div class="w-full max-w-md bg-white/70 bg-blur rounded-2xl shadow-custom p-8 border border-white/20">
+            
+            <!-- Login Form -->
+            <form class="space-y-6">
+                
+                <!-- Username Input -->
+                <div>
+                    <label for="username" class="block text-dark font-medium mb-2">Username</label>
+                    <div class="relative">
+                        <span class="absolute left-3 top-1/2 -translate-y-1/2 text-secondary">
+                            <i class="fa fa-user"></i>
+                        </span>
+                        <input type="text" id="username" placeholder="Ilagay ang iyong username" 
+                            class="w-full pl-10 pr-4 py-3 rounded-lg border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all duration-300">
+                    </div>
+                </div>
+
+                <!-- Password Input -->
+                <div>
+                    <label for="password" class="block text-dark font-medium mb-2">Password</label>
+                    <div class="relative">
+                        <span class="absolute left-3 top-1/2 -translate-y-1/2 text-secondary">
+                            <i class="fa fa-lock"></i>
+                        </span>
+                        <input type="password" id="password" placeholder="••••••••" 
+                            class="w-full pl-10 pr-10 py-3 rounded-lg border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all duration-300">
+                        <button type="button" class="absolute right-3 top-1/2 -translate-y-1/2 text-secondary hover:text-dark">
+                            <i class="fa fa-eye-slash"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Options: Remember Me & Forgot Password -->
+                <div class="flex items-center justify-between text-sm">
+                    <label class="flex items-center gap-2 text-secondary cursor-pointer">
+                        <input type="checkbox" class="w-4 h-4 text-primary rounded border-gray-200 focus:ring-primary">
+                        <span>Remember Me</span>
+                    </label>
+                    <a href="#" class="text-primary hover:underline">Forgot Password?</a>
+                </div>
+
+                <!-- Login Button -->
+                <button type="submit" 
+                    class="w-full bg-gradient-to-r from-primary to-blue-600 text-white font-medium py-3 rounded-lg hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300 active:scale-[0.98]">
+                    LOG IN
+                </button>
+
+                <!-- Divider -->
+                <div class="relative flex items-center justify-center my-6">
+                    <div class="border-t border-gray-200 absolute w-full"></div>
+                    <span class="bg-white/70 px-4 text-secondary text-sm relative">OR</span>
+                </div>
+
+                <!-- Social Login Options -->
+                <div class="grid grid-cols-3 gap-3">
+                    <button type="button" class="flex items-center justify-center p-2.5 rounded-lg border border-gray-200 hover:bg-gray-50 transition-colors">
+                        <i class="fa fa-google text-red-500 text-lg"></i>
+                    </button>
+                    <button type="button" class="flex items-center justify-center p-2.5 rounded-lg border border-gray-200 hover:bg-gray-50 transition-colors">
+                        <i class="fa fa-facebook text-blue-600 text-lg"></i>
+                    </button>
+                    <button type="button" class="flex items-center justify-center p-2.5 rounded-lg border border-gray-200 hover:bg-gray-50 transition-colors">
+                        <i class="fa fa-github text-dark text-lg"></i>
+                    </button>
+                </div>
+
+            </form>
+        </div>
+
+        <!-- Sign Up Link -->
+        <p class="mt-8 text-secondary text-sm">
+            Wala pang account? <a href="#" class="text-primary font-medium hover:underline">Mag-register dito</a>
+        </p>
+
+        <!-- Footer Verse -->
+        <p class="mt-6 text-xs text-gray-500 text-center max-w-xs">
+            "Ang pinakamaliit ay magiging isang libo, at ang pinakahina ay magiging isang makapangyarihang bansa."
+        </p>
+
+    </div>
+
+    <!-- Simple JS para sa effects lang -->
+    <script>
+        // Password show/hide logic
+        const eyeBtn = document.querySelector('.fa-eye-slash').parentNode;
+        const passField = document.getElementById('password');
+        
+        eyeBtn.addEventListener('click', () => {
+            if(passField.type === 'password') {
+                passField.type = 'text';
+                eyeBtn.innerHTML = '<i class="fa fa-eye"></i>';
+            } else {
+                passField.type = 'password';
+                eyeBtn.innerHTML = '<i class="fa fa-eye-slash"></i>';
+            }
+        });
+
+        // Form submit action (pwedeng palitan mo mamaya)
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const user = document.getElementById('username').value;
+            const pass = document.getElementById('password').value;
+            
+            if(user && pass) {
+                alert(`Welcome, ${user}!\nMatagumpay ka nang nakapasok.\n\nTandaan mo: Isaiah 60:22 ✨`);
+            } else {
+                alert('Pakiusap, punan ang lahat ng patlang.');
+            }
+        });
+    </script>
+
+</body>
+</html>
+

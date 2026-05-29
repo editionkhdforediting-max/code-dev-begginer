@@ -1,2 +1,0 @@
-# code-dev-begginer
-haha
